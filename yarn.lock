@@ -2311,10 +2311,10 @@ uri-js@^4.2.2:
   dependencies:
     punycode "^2.1.0"
 
-utf-8-validate@^6.1.0:
-  version "6.1.0"
-  resolved "https://registry.yarnpkg.com/utf-8-validate/-/utf-8-validate-6.1.0.tgz#a541c3041319a07f7f49f14f403acd518c030587"
-  integrity sha512-+VqK0s7hdUuvL95ExzfqCqvsuA2A+3KzNYibPeeDnGU9L5onk8CY5/H30kCHLpVMzEh6HV9Dv8uw+E+Mz4X/dA==
+utf-8-validate@^6.2.0:
+  version "6.2.0"
+  resolved "https://registry.yarnpkg.com/utf-8-validate/-/utf-8-validate-6.2.0.tgz#68b769fc2b1dd3e7ebc4ed053b2c56ff563d74bc"
+  integrity sha512-WI6bG1zJ6gWlrlOphGs+QMeMBC84/WxVkgpn0nVtEchpgBj7SR63zqZ8dA/W+sDtAky+ID0aQYkAqo4oisoMMg==
   dependencies:
     node-gyp-build "^4.3.0"
 
