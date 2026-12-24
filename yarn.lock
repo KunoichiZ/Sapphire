@@ -797,10 +797,10 @@ braces@^3.0.3:
   dependencies:
     fill-range "^7.1.1"
 
-bufferutil@^4.2.0:
-  version "4.2.0"
-  resolved "https://registry.yarnpkg.com/bufferutil/-/bufferutil-4.2.0.tgz#1abe5ba474e096c7e3b00c2513ba631dc8a17010"
-  integrity sha512-gyy58jET9kst2IGyBKb96a4Y2bPGTHXGyCd0/1eqIV3hr1Sz3VxtA8n7bXh8fLIuE2K6Z0Upax5a5Msx+HU1IQ==
+bufferutil@^4.3.0:
+  version "4.3.0"
+  resolved "https://registry.yarnpkg.com/bufferutil/-/bufferutil-4.3.0.tgz#a63fd76e002f6931c424aa714bed21a58164d6c0"
+  integrity sha512-EwE0k1whEPu7R2PN5r6HW0MCNTYTeEc2comaQz5CcigOGapqNUfvdW2gdj48GhUOsFw+3jSo8Ofg42jRhlMMSg==
   dependencies:
     node-gyp-build "^4.3.0"
 
