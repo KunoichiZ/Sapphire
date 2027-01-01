@@ -32,7 +32,7 @@
 		"@typescript-eslint/eslint-plugin": "^5.61.0",
 		"@typescript-eslint/parser": "^5.61.0",
 		"eslint": "^10.2.0",
-		"eslint-config-prettier": "^10.2.0",
+		"eslint-config-prettier": "^10.3.0",
 		"eslint-plugin-prettier": "^5.5.7",
 		"prettier": "^3.10.3",
 		"tsc-watch": "^8.0.0",
